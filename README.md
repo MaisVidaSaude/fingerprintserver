@@ -88,8 +88,12 @@ A janela de estado mostra:
 | Porta ws 21187 | Aberta | Fechada |
 | Porta wss 21188 | Aberta | Fechada |
 
-Tem ainda os botões **Abrir aplicação web** (abre o POS), **Reiniciar** e **Sair**, o registo de
+Tem ainda os botões **Abrir aplicação web** (abre o POS), **Reiniciar** e **Ocultar**, o registo de
 atividade com data e hora, e o menu **Idioma** (Português / English).
+
+**Ocultar** (ou o **X** da janela) só esconde a janela: o servidor continua a correr junto ao relógio e o
+POS continua a usar o leitor. Para fechar o servidor, use **Sair** no menu do ícone (botão direito) ou
+**Ficheiro → Sair**.
 
 ## Resolução de problemas
 
